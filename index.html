@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern To-Do App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="todo-container">
+
+    <img src="https://cdn-icons-png.flaticon.com/512/3281/3281289.png" class="logo">
+
+    <h1>My Daily Tasks</h1>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Add your task here...">
+      <button id="addBtn">+</button>
+    </div>
+
+    <div class="filter-buttons">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('completed')">Done</button>
+      <button onclick="filterTasks('pending')">Pending</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="footer">
+      <p>Tasks: <span id="taskCount">0</span></p>
+      <button id="clearBtn">Remove All</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
